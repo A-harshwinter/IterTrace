@@ -1,0 +1,5 @@
+import {
+  "local/itertrace" @trace,
+}
+
+pkgtype(kind: "executable")

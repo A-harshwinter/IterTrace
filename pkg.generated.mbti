@@ -1,0 +1,26 @@
+// Generated file, DON'T EDIT IT
+package "local/itertrace"
+
+// Values
+pub fn scan(String) -> Trace
+
+// Errors
+
+// Types and methods
+pub struct Sample {
+  line : Int32
+  segment : Int32
+  iteration : Int32
+  continuity : Double
+}
+
+pub struct Trace {
+  samples : Array[Sample]
+  rejected_lines : Array[Int32]
+  repeated_lines : Array[Int32]
+  unsupported_headers : Array[Int32]
+}
+
+// Type aliases
+
+// Traits
